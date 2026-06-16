@@ -1,0 +1,2 @@
+Para leer los distintos tipos de data sets lo que necesitamos es hacer 
+un data set handler para crear un input que siga el mismo formato y que pueda ser usado en el pytest.mark.parametrize

@@ -1,0 +1,48 @@
+# Python package
+# Create and test a Python package on multiple Python versions.
+# Add steps that analyze code, save the dist with the build record, publish to a PyPI-compatible index, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/python
+
+trigger:
+  - TBD
+  
+pool:
+  vmImage: ubuntu-latest
+strategy:
+  matrix:
+    Python37:
+      python.version: '3.10'
+
+steps:
+- task: UsePythonVersion@0
+  inputs:
+    versionSpec: '$(python.version)'
+  displayName: 'Use Python $(python.version)'
+    
+  
+- script: |
+    python -m pip install --upgrade pip
+    pip install pytest
+    pip install filelock
+    pip install pytest-xdist
+    pip install pytest-repeat
+    pip install selenium
+    pip install requests
+    pip install boto3
+    pip install webdriver_manager
+    pip install pytest pytest-azurepipelines
+  displayName: 'Install dependencies'
+
+
+- script: |
+    cd TestCases
+    python3 get_all_datasets.py
+    pytest -n 40
+  displayName: 'pytest'
+  timeoutInMinutes: 120
+
+  env:
+    aws_access_key_id: $(aws_access_key_id) 
+    aws_secret_access_key: $(aws_secret_access_key)
+    region_name: $(region_name)
+  

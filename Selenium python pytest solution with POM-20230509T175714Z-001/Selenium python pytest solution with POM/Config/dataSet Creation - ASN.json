@@ -1,0 +1,679 @@
+{
+  "test_type": "creation",
+  "test_id": "ASN",
+  "financial_client_ail_full_review_reject": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement FC Full Review toberejected",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFT",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Financial Client",
+        "Variables.financialClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "new_client_ail_full_review_reject": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement NC Full Review toberejected",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFT",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "New Client",
+        "Variables.newClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "customer_relationship_no_ail": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation CR No AIL",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Customer Relationship",
+        "Variables.customerRelationshipValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "new_client_ail_full_review": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation NC Full Review",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFR",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "New Client",
+        "Variables.newClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "master_client_ail_full_review_reject": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement MC Full Review toberejected",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFT",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Master Client",
+        "Variables.masterClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "customer_relationship_ail_full_review_reject": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement CR Full Review toberejected",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFT",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Customer Relationship",
+        "Variables.customerRelationshipValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "mms_opportunity_id_ail_full_review_reject": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement MMS Full Review toberejected",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFT",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "MMS Opportunity ID",
+        "Variables.mmsOppIdAil"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "new_client_no_ail": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation NC No AIL",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "New Client",
+        "Variables.newClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "mms_opportunity_id_ail_full_review": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation MMS Full Review",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFR",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "MMS Opportunity ID",
+        "Variables.mmsOppIdAil"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "customer_relationship_ail_full_review": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation CR Full Review",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFR",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Customer Relationship",
+        "Variables.customerRelationshipValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "mms_opportunity_id_no_ail": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation MMS No AIL",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "MMS Opportunity ID",
+        "Variables.mmsOppIdNoAil"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "no_client_no_ail": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation No Client No AIL",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "4"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "3"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "financial_client_ail_full_review": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation FC Full Review",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFR",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Financial Client",
+        "Variables.financialClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "master_client_ail_full_review": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation MC Full Review",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFR",
+      "order": "6"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Master Client",
+        "Variables.masterClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "master_client_no_ail": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation MC No AIL",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Master Client",
+        "Variables.masterClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "no_client_ail_full_review": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation No Client Full Review",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "4"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFR",
+      "order": "5"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "financial_client_no_ail": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement Creation FC No AIL",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "5"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "3"
+    },
+    "opportunity_selection": {
+      "fieldType": "inputmethod",
+      "locator": "Locators.opportunitySelectionInput_xpath",
+      "value": [
+        "Financial Client",
+        "Variables.financialClientValue"
+      ],
+      "order": "4"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  },
+  "no_client_ail_full_review_reject": {
+    "request_name": {
+      "fieldType": "textbox",
+      "locator": "Locators.recordNameInput_xpath",
+      "value": "Automated ASN Agreement No Client Full Review toberejected",
+      "order": "1"
+    },
+    "requires_ail_approval": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.ailApprovalRequiredInput_xpath",
+      "value": "Variables.fieldOptionYes",
+      "order": "4"
+    },
+    "contract_related_to_opportunity": {
+      "fieldType": "dropdown_single",
+      "locator": "Locators.contractRelatedToOpportunityInput_xpath",
+      "value": "Variables.fieldOptionNo",
+      "order": "3"
+    },
+    "risk_and_complexity_factors": {
+      "fieldType": "dropdown_multi",
+      "locator": "Locators.riskandComplexityFactorsInput_xpath",
+      "value": "Variables.riskAndComplexityFactorsAilFT",
+      "order": "5"
+    },
+    "lead_contracting_professional_1": {
+      "fieldType": "peoplepicker",
+      "locator": "Locators.leadContractingProfessional1Input_xpath",
+      "value": "Variables.leadLegalProfessional",
+      "order": "2"
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+    "testCase": {
+        "type_of_support": [
+            {
+                "All Other Requests": [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.allOther"
+                    }
+                ]
+            },
+            {
+                "Master Services Agreement (MSA)" : [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.MSA"
+                    }
+                ]
+            },
+            {
+                "Non-Disclosure Agreement (NDA)" : [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.NDA"
+                    }
+                ]
+            },
+            {
+                "Raise Contract Change" : [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.CCN"
+                    }
+                ]
+            },
+            {
+                "RFP or Client Proposal" : [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.RFP"
+                    }
+                ]
+            },
+            {
+                "Statement of Work (SOW)": [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.SOW"
+                    }
+
+                ]
+            },
+            {
+                "Subcontract": [
+                    {
+                        "fieldType" : 1,
+                        "locator": "Locators.recordNameInput_xpath",
+                        "value" : "replace"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.requestTypeInput_xpath",
+                        "value" : "Variables.SUB"
+                    }
+                ]
+            }
+        ],
+        "client_type": [
+            {
+                "CR": [
+                    {
+                        "fieldType" : 6,
+                        "locator": "Locators.opportunitySelectionInput_xpath",
+                        "value" : ["Customer Relationship", "Variables.customerRelationshipValue"]
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.sellingCountryInput_xpath",
+                        "value" : "Variables.sellingCountryName"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.clientGroupNameInput_xpath",
+                        "value" : "Variables.clientGroupName"
+                    }
+                ]
+            },
+            {
+                "FC": [
+                {
+                    "fieldType" : 6,
+                    "locator": "Locators.opportunitySelectionInput_xpath",
+                    "value" : ["Financial Client", "Variables.financialClientValue"]
+                },
+                {
+                    "fieldType" : 2,
+                    "locator": "Locators.sellingCountryInput_xpath",
+                    "value" : "Variables.sellingCountryName"
+                },
+                {
+                    "fieldType" : 2,
+                    "locator": "Locators.clientGroupNameInput_xpath",
+                    "value" : "Variables.clientGroupName"
+                }
+                ]
+            },
+            {
+                "MC": [
+                    {
+                        "fieldType" : 6,
+                        "locator": "Locators.opportunitySelectionInput_xpath",
+                        "value" : ["Master Client", "Variables.masterClientValue"]
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.sellingCountryInput_xpath",
+                        "value" : "Variables.sellingCountryName"
+                    },
+                    {
+                        "fieldType" : 2,
+                        "locator": "Locators.clientGroupNameInput_xpath",
+                        "value" : "Variables.clientGroupName"
+                    }
+                ]
+            },
+            {
+                "MMS": [
+                    {
+                        "fieldType" : 6,
+                        "locator": "Locators.opportunitySelectionInput_xpath",
+                        "value" : ["MMS Opportunity ID", "Variables.mmsOppIdNoAil"]
+                        
+                    }
+                ]
+            },
+            {
+                "NC": [
+                {
+                    "fieldType" : 6,
+                    "locator": "Locators.opportunitySelectionInput_xpath",
+                    "value" : ["New Client", "Variables.newClientValue"]
+                },
+                {
+                    "fieldType" : 2,
+                    "locator": "Locators.sellingCountryInput_xpath",
+                    "value" : "Variables.sellingCountryName"
+                },
+                {
+                    "fieldType" : 2,
+                    "locator": "Locators.clientGroupNameInput_xpath",
+                    "value" : "Variables.clientGroupName"
+                }
+                ]
+            }
+        ],
+        "base": [
+            {
+                "fieldType" : 9,
+                "locator": "Locators.acqusitionorPMIContractInputYes_xpath",
+                "value" : ""
+            },
+            {
+                "fieldType" : 2,
+                "locator": "Locators.acquisitionNameInput_xpath",
+                "value" : "Variables.acquisitionName"
+            },
+            {
+                "fieldType" : 2,
+                "locator": "Locators.legalContractSelectionInput_xpath",
+                "value" : "Variables.legalContractSelection"
+            },
+            {
+                "fieldType" : 11,
+                "locator" : "Locators.legalContactInput_xpath",
+                "value" : "Variables.auto007UserEmail"
+            },
+            {
+                "fieldType" : 9,
+                "locator": "Locators.piiInScopeInputNo_xpath",
+                "value" : ""
+            },
+            {
+                "fieldType" : 2,
+                "locator": "Locators.REQTowerInput_xpath",
+                "value" : "Variables.mondelezTower"
+            },
+            {
+                "fieldType" : 4,
+                "locator" : 0,
+                "value" : "Variables.contractDescription"
+            },
+            {
+                "fieldType" : 8,
+                "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+                "value" : "Variables.valueLocalCurrency"
+            },
+            {
+                "fieldType" : 2,
+                "locator": "Locators.currencyDescriptionInput_xpath",
+                "value" : "Variables.currencyDescription"
+            },
+            {
+                "fieldType" : 3,
+                "locator": "Locators.serviceAttributesInput_xpath",
+                "value" : "Variables.serviceAttributes"
+            },
+            {
+                "fieldType" : 3,
+                "locator": "Locators.serviceGroupInput_xpath",
+                "value" : "Variables.serviceGroup"
+            }
+        ]
+    }
+}

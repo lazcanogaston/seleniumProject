@@ -1,0 +1,440 @@
+{
+    "botUser" : "MMD TstAuto007",
+    "testCase" : {
+        "SOW_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "OCS",
+                "SCC"
+            ]
+        },
+        "MSOW_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "OCS",
+                "SCC"
+            ]
+        },
+        "MSA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "OCS",
+                "SCC"
+            ]
+        },
+        "RFX_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "CCN",
+                "TPA",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "LCA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"   
+            ]
+        },
+        "NDA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "CCN",
+                "ASN",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC" 
+            ]
+        },
+        "OCA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "SSA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "SFA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "DPA_AgreementAssoc_PRDFIX" :{
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "LCA",
+                "OCA",
+                "SSA",
+                "CCN",
+                "ASN",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "CCN_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "IND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "ASN_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "TPA",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "SUB_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "SBS_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "TMA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "TPA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "TPA",
+                "BND",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "VAA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": []
+        },
+        "BND_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "LCA",
+                "OCA",
+                "SSA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "TMA",
+                "TPA",
+                "PCG",
+                "LIA",
+                "SCC"
+            ]
+        },
+        "IND_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "CCN"
+            ]
+        },
+        "PCG_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "LCA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TPA",
+                "BND",
+                "SCC"
+            ]
+        },
+        "LIA_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND"
+            ]
+        },
+        "OCS_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "OCS"
+            ]
+        },
+        "SCC_AgreementAssoc_PRDFIX": {
+            "posibleAssociations": [
+                "SOW",
+                "MSOW",
+                "MSA",
+                "RFX",
+                "LCA",
+                "NDA",
+                "OCA",
+                "SSA",
+                "SFA",
+                "DPA",
+                "CCN",
+                "ASN",
+                "SUB",
+                "SBS",
+                "TMA",
+                "TPA",
+                "BND",
+                "PCG"
+            ]
+        }  
+    }     
+}
+

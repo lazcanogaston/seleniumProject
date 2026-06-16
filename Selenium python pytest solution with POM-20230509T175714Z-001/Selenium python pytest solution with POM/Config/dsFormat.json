@@ -1,0 +1,969 @@
+{
+    "dataset": "BND_SP_28",
+    "customer_relationship": {
+     "ail_fast_track": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation CR Fast Track"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Customer Relationship",
+        "Variables.customerRelationshipValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFT"
+      }
+     ],
+     "ail_full_review": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation CR Full Review"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Customer Relationship",
+        "Variables.customerRelationshipValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFR"
+      }
+     ],
+     "no_ail": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation CR No AIL"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Customer Relationship",
+        "Variables.customerRelationshipValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionNo"
+      }
+     ]
+    },
+    "financial_client": {
+     "ail_fast_track": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation FC Fast Track"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Financial Client",
+        "Variables.financialClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFT"
+      }
+     ],
+     "ail_full_review": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation FC Full Review"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Financial Client",
+        "Variables.financialClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFR"
+      }
+     ],
+     "no_ail": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation FC No AIL"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Financial Client",
+        "Variables.financialClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionNo"
+      }
+     ]
+    },
+    "master_client": {
+     "ail_fast_track": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation MC Fast Track"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Master Client",
+        "Variables.masterClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFT"
+      }
+     ],
+     "ail_full_review": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation MC Full Review"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Master Client",
+        "Variables.masterClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFR"
+      }
+     ],
+     "no_ail": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation MC No AIL"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "Master Client",
+        "Variables.masterClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionNo"
+      }
+     ]
+    },
+    "mms_opportunity_id": {
+     "ail_fast_track": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation MMS Fast Track"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "MMS Opportunity ID",
+        "Variables.mmsOppIdAil"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFT"
+      }
+     ],
+     "ail_full_review": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation MMS Full Review"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "MMS Opportunity ID",
+        "Variables.mmsOppIdAil"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFR"
+      }
+     ],
+     "no_ail": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation MMS No AIL"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "MMS Opportunity ID",
+        "Variables.mmsOppIdNoAil"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionNo"
+      }
+     ]
+    },
+    "new_client": {
+     "ail_fast_track": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation NC Fast Track"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "New Client",
+        "Variables.newClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFT"
+      }
+     ],
+     "ail_full_review": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation NC Full Review"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "New Client",
+        "Variables.newClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionYes"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.riskandComplexityFactorsInput_xpath",
+       "value": "Variables.riskAndComplexityFactorsAilFR"
+      }
+     ],
+     "no_ail": [
+      {
+       "fieldType": 1,
+       "locator": "Locators.recordNameInput_xpath",
+       "value": "Automated BND Agreement Creation NC No AIL"
+      },
+      {
+       "fieldType": 11,
+       "locator": "Locators.leadContractingProfessional1Input_xpath",
+       "value": "Variables.leadLegalProfessional"
+      },
+      {
+       "fieldType": 5,
+       "locator": "Locators.contractProposalSubmitionDateCalendar_xpath",
+       "value": "Variables.dateTime1"
+      },
+      {
+       "fieldType": 6,
+       "locator": "Locators.opportunitySelectionInput_xpath",
+       "value": [
+        "New Client",
+        "Variables.newClientValue"
+       ]
+      },
+      {
+       "fieldType": 8,
+       "locator": "Locators.valueLocalCurrencyNewInput_xpath",
+       "value": "Variables.valueLocalCurrency"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.currencyDescriptionInput_xpath",
+       "value": "Variables.currencyDescription"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.serviceGroupInput_xpath",
+       "value": "Variables.serviceGroup"
+      },
+      {
+       "fieldType": 3,
+       "locator": "Locators.componentoftheNewInput_xpath",
+       "value": "Variables.componentOfTheNew3"
+      },
+      {
+       "fieldType": 9,
+       "locator": "Locators.piiInScopeInputNo_xpath"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.sellingCountryInput_xpath",
+       "value": "Variables.sellingCountryName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.clientGroupNameInput_xpath",
+       "value": "Variables.clientGroupName"
+      },
+      {
+       "fieldType": 2,
+       "locator": "Locators.ailApprovalRequiredInput_xpath",
+       "value": "Variables.fieldOptionNo"
+      }
+     ]
+    },
+    "no_client": {}
+   }
